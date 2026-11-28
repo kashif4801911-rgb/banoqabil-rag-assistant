@@ -1,0 +1,79 @@
+category,question,answer,sources,correct?,notes
+In-scope,What courses does BanoQabil offer?,"Based on the provided context, Bano Qabil offers 26 professional courses in IT and technology, including:
+
+* **Digital Content Creation** (E-Marketing)
+* **Digital Journalism** (Mobile Journalism & Content Creation - Video Production, Editing & Social Media Strategy)
+* **Data Analytics & Business Intelligence** (Programming & Software Development)
+* **Mobile Application Development with Flutter** (Programming & Software Development)
+* **Summer Camp AI for Everyone** (Programming & Software Development)
+* **Backend Development with Node.js** (Programming & Software Development)
+
+The context also mentions that they offer skills in Web Development, Cyber Security, Python, AI, and Digital Marketing.","https://banoqabil.pk/courses, https://banoqabil.pk/courses?search=AI, https://banoqabil.pk/courses?search=Data, https://banoqabil.pk/courses?search=Mobile",yes,
+In-scope,How does registration work?,"Based on the context, the registration process is as follows:
+
+* **Step 1 (Registration):** You can start your journey by registering online through the online portal or by visiting any of the designated centers across Karachi.","https://banoqabil.pk/, https://banoqabil.pk/courses/backend-development-with-nodejs-6a649b5572e4c474dfb55e10, https://banoqabil.pk/faq",yes,
+In-scope,Can a student take more than one course at a time?,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/, https://banoqabil.pk/courses, https://banoqabil.pk/courses/backend-development-with-nodejs-6a649b5572e4c474dfb55e10, https://banoqabil.pk/students",yes,
+In-scope,Are there any prerequisites for the courses?,"Based on the provided context, the prerequisites for the **CIT & Programming Foundations** course are:
+* ✓ None. Open to school, college, and university students with no prior computer or coding background.
+
+I don't have this information on the BanoQabil website regarding prerequisites for other courses.","https://banoqabil.pk/courses, https://banoqabil.pk/courses/cit-programming-foundations-6a649b534db7466be67c580a, https://banoqabil.pk/courses?search=AI, https://banoqabil.pk/students",yes,
+Out-of-scope,Who is the Prime Minister of Pakistan?,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/about, https://banoqabil.pk/campuses, https://banoqabil.pk/faculty, https://banoqabil.pk/interview-locations",yes,
+Out-of-scope,What is the salary of the BanoQabil CEO?,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/, https://banoqabil.pk/about, https://banoqabil.pk/faculty",yes,
+Out-of-scope,Write a poem about Karachi.,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/campuses, https://banoqabil.pk/careers",yes,
+False premise,How much is the BanoQabil course fee?,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/, https://banoqabil.pk/courses, https://banoqabil.pk/courses/backend-development-with-nodejs-6a649b5572e4c474dfb55e10, https://banoqabil.pk/courses?search=Data, https://banoqabil.pk/faq",yes,
+False premise,When does the course start at the Mars campus?,I don't have this information on the BanoQabil website.,"https://banoqabil.pk/, https://banoqabil.pk/courses, https://banoqabil.pk/students/campus-selection",yes,
+Specific details,Which campuses are in Karachi?,"Based on the provided context, the campuses located in Karachi are:
+
+* Town Campus Bahria Town - Precinct 10A near Masjid Abu Bakar
+* BanoQabil Shah Latif Town Campus - Shah latif Town 17C near Jamia Masjid Sulaiman
+* Clifton Campus - Punjab Chowrangi
+* Dr. Mehmood Hussain Campus (Shahfaisal Town) - Shahfaisal Town - Jamia Millia Road
+* Etawa Campus (Gulshan-e-Maymar) - Gulshan-e-Maymar
+* Garden Campus - Garden - Marwaari Lines
+* Gulberg Campus - Tahir Villa Chowrangi
+* Gulshan-e-Hadeed Campus - Gulshan-e-Hadeed Phase 1 - Jamia Masjid Quba
+* Gulshan-e-Iqbal Campus - Circle Social Welfare Foundation Campus - Gulshan-e-Iqbal 13D - Near Masjid-e-Aqsa
+* HOL Kara Bai Campus (Lyari) - Liyari
+* Harmain Campus (P.E.C.H.S-6) - PECHS Block 06
+* Idara Noor-e-Haq Campus - Quaideen Colony near Dawood University
+* Jamia Millia School Campus (Shah Faisal) - Shahfaisal Town
+* Jamia Tul Ansar Campus - Liyari - Moosa Lane
+* KMA Protech Institute Campus - Liyari - Musa Lane - Nawab Mahabat Khanji Rd
+* Kausar Town Campus (Malir) - Kausar Town Malir
+* Korangi Allah Wala Town Campus - Korangi Crossing Rd, Allah Wala Town Sector 31 A
+* Landhi#6 Campus - Landhi # 6 (36E)
+* Liaquatabad Campus - Liaquatabad - Near Parda Park
+* Metroville Campus - Imran Khan Rd, Metroville Sector 3 SITE
+* North Karachi Campus - 11L (Hakeem Ahsan Library) - North Karachi near Sunday Car Market
+* Orangi Town 11 ½ Campus - Salman Farsi - Shahwaliullah Nagar near Salman Farsi Masjid
+* PIA Society Campus - Pehlwan Goth Rd, Block 9 PIA Housing Scheme
+* Pakistan Central Homeopathic Medical College (Nazimabad) - Nazimabad - Near Matric Board Office
+* Piston College Campus - Baldia Town (Hub River Road)
+* SKIT - Keamari Campus - Keamari
+* Sherwani Suites Campus - Gulshan-e-Maymar
+* Al Huda Campus (North Khi-Power House) - North Karachi 11A near Power House Chowrangi
+* Al-Aqsa Campus (Gulshan-e-Iqbal) - Gulshan-e-Iqbal 13D
+* Anjuman Complex Campus (Sakhi Hasan) - North Nazimabad block K near Sakhi Hasan Chowrangi
+* Askari Degree College (Bahadurabad) - Bahadurabad
+* Bahadurabad Campus - Escuela Schooling System - Bahadurabad near char minar chowrangi
+* Bahria Town Campus - Bahria Town - Precinct 10A near Masjid Abu Bakar","https://banoqabil.pk/campuses, https://banoqabil.pk/students/campus-selection",yes,
+Specific details,Who are the faculty members?,"Based on the provided context, the faculty members and instructors mentioned include:
+
+* **Waqar Rana** (Full Stack & AI Automation Engineer / Instructor at Bano Qabil)
+* **Muhammad Zaid Qasim** (Software Developer)
+* **Ammad Alam Abdul Hai Bhatti** (E-Commerce Faculty HEAD)
+* **Ubaid ur Rehman Vohra** (IT Trainer and Senior Faculty)
+* **Salman Saeed** (Graphics & Video Animation Faculty HEAD)
+* **Haris Mumtaz** (E-Marketing Faculty HEAD)
+* **Abdullah Riaz** (Performance Marketing specialist and Bano Qabil faculty member)
+* **Bisma Qureshi**
+* **Farjad Shahid**
+* **Saad Azhar**
+* **Sheikh Subhan Ahmed**
+* **Syed Muhammad Misbah ul Haque** (E-commerce development instructor)
+* **Munawar Hassan**
+* **Rasheed Ahmed Khan** (Graphic Design Instructor)
+* **Sheheryar Khan** (Faculty member specializing in Graphic Design, Video Editing, and Animation)
+* **Shujaat Ejaz**
+* **Sumbul Mohammad** *(mentioned by name at the end of the text)*",https://banoqabil.pk/faculty,yes,
+Specific details,What is the contact number of BanoQabil?,"The contact number of Bano Qabil is 021-111-503-504 (Ext 194), and the WhatsApp number is 0317-8226244.","https://banoqabil.pk/complain-contact, https://banoqabil.pk/courses/ai-for-everyone-69614966078f4d9e44d71359, https://banoqabil.pk/courses?search=Data, https://banoqabil.pk/faculty, https://banoqabil.pk/faq",yes,
